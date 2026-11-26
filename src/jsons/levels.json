@@ -1,0 +1,36 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "title": "Easy Start",
+      "tubeCapacity": 4,
+      "colors": ["red", "blue", "green"],
+      "emptyTubes": 2,
+      "timeLimit": 180
+    },
+    {
+      "id": 2,
+      "title": "Warm Up",
+      "tubeCapacity": 4,
+      "colors": ["red", "blue", "green", "yellow"],
+      "emptyTubes": 2,
+      "timeLimit": 210
+    },
+    {
+      "id": 3,
+      "title": "Mixed Colors",
+      "tubeCapacity": 4,
+      "colors": ["red", "blue", "green", "yellow", "purple"],
+      "emptyTubes": 2,
+      "timeLimit": 240
+    },
+    {
+      "id": 4,
+      "title": "Hard Shuffle",
+      "tubeCapacity": 4,
+      "colors": ["red", "blue", "green", "yellow", "purple", "orange"],
+      "emptyTubes": 2,
+      "timeLimit": 300
+    }
+  ]
+}
